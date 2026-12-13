@@ -4,13 +4,15 @@ A Windows desktop audio visualizer built as a miniature steel platform. Its 437 
 
 ![The steel platform responding to a mixed synthetic preview](docs/screenshots/400-mixed-dark.png)
 
-## Run the portable application
+## Run the portable app on Windows
 
-The [user manual](docs/User%20Manual.txt) covers prerequisites, first launch, tray controls and troubleshooting. A copy ships beside the executable.
+1. Right-click `Beats-Reactor-1.3.0-win-x64.zip` and choose **Extract All**. GitHub's **Code → Download ZIP** contains the source files and requires a [local build](#build-from-source).
+2. Open the extracted `Beats Reactor-win32-x64` folder and double-click **Beats Reactor.exe**. Keep the other files and folders alongside it. The app is unsigned, so Windows may show an unknown-publisher warning.
+3. Play music and look in the lower-left corner of your screen. Double-click the circular grid icon near the clock to open **Settings**.
 
-Extract `release/Beats-Reactor-1.3.0-win-x64.zip`, or copy the entire `release/1.3.0/Beats Reactor-win32-x64` directory to a writable location and double-click **Beats Reactor.exe**. Keep its resources and DLLs alongside it. The portable distribution uses the Windows .NET Framework 4.x runtime for its x64 helper. The tested machine has Framework 4.8.1. The binary is unsigned and Windows SmartScreen may prompt on first launch.
+The [user manual](docs/User%20Manual.txt) covers system requirements, controls and troubleshooting. You can also read it offline in `User Manual.txt` beside the executable.
 
-Play audio through your usual output. Right-click the circular grid icon in the notification area, including its overflow menu, to open **Settings**. Double-clicking the icon or launching the executable again also opens settings. Select **Follow default output** to follow the multimedia render endpoint or choose a specific device. The diagnostics show the endpoint name, sample rate, band activity and frame rates.
+If the tray icon is hidden, check the overflow menu near the clock or launch the executable again to open **Settings**. Select **Follow default output** or choose the device your player uses. The six meters show which frequencies the app hears.
 
 Use the tray to pause, hide, resize, change monitors, unlock dragging, reset defaults or quit. Hiding the widget stops capture. The settings window can be closed independently. The optional synthetic sources are labeled in the settings source selector and last only for the current session. Select **Live system audio** to return to playback.
 
@@ -36,6 +38,8 @@ node scripts/smoke.mjs
 The loopback test plays a short 1 kHz WAV through the default device. The packaged smoke test opens a temporary profile, captures screenshots, plays four short tones, switches the application's capture endpoint and terminates its own helper once to exercise recovery. Run these in an interactive Windows session with the default output audible and other playback stopped. To recreate the ZIP, run `tar.exe -a -c -f release/Beats-Reactor-1.3.0-win-x64.zip -C release/1.3.0 'Beats Reactor-win32-x64'` after packaging. Packaging regenerates `release/1.3.0/Beats Reactor-win32-x64`. Keep personal files outside that generated directory.
 
 ## Troubleshooting
+
+If the steps below don't help, [search or open a GitHub issue](https://github.com/Cigarettekid/beats-reactor/issues). Include your app and Windows versions, steps to reproduce the problem and what you expected to happen. Remove personal details from screenshots and error messages before posting.
 
 - **Widget is hard to find.** Use the tray's **Show widget**, **Reposition on monitor** or **Reset defaults**. Unlock click-through before dragging. The selected display uses Windows work-area coordinates in logical pixels.
 - **No movement.** Choose live audio, clear pause, check the selected playback device and look at the six bands. Try **Reconnect** after reconnecting a headset or after a capture failure. Lower the noise gate or increase sensitivity for quiet playback. System mute, per-player routing, exclusive playback and protected streams can affect capture. Notifications and games on the selected output contribute to the same mix.
