@@ -1,0 +1,6 @@
+node_modules/
+build/
+dist/
+release/
+test-output/
+.npm-cache/

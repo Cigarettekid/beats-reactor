@@ -1,0 +1,84 @@
+REACTOR BEATS 1.3  |  WINDOWS USER MANUAL
+
+First launch
+------------
+1. Right-click the Reactor Beats ZIP in File Explorer and choose Extract All.
+2. Open the extracted Reactor Beats-win32-x64 folder. Double-click
+   Reactor Beats.exe. Keep the other files and folders alongside it.
+3. Play a song or video through your speakers or headphones. Look above the
+   taskbar at the lower left of your screen. The steel plates move with the
+   sound and settle when playback stops.
+
+For a desktop shortcut, right-click Reactor Beats.exe, choose Show more
+options if available, then Send to > Desktop (create shortcut).
+
+What your PC needs
+------------------
+* A 64-bit Intel or AMD Windows PC. This release was tested on Windows 11
+  25H2. Windows 10 x64 is also targeted and has not been verified.
+* A working Windows playback device and graphics that support WebGL 2.
+* Windows .NET Framework 4.x for the audio helper. Windows normally includes
+  it. Try the app first. Windows 11 version 22H2 and later includes 4.8.1,
+  the version used in testing. Windows 10 version 22H2 includes 4.8.
+
+The ZIP includes the application runtime. You can run it without installing
+Node.js, npm, Electron, Visual Studio or a .NET SDK. Playback works offline
+and uses your regular Windows account. The app is unsigned, so Windows may
+show an unknown-publisher notice.
+
+If Windows specifically reports a missing .NET Framework runtime, check
+Microsoft's Windows version table and choose the Runtime download for your
+Windows version. On the tested Windows 11 release it is already included.
+Windows version table:
+https://learn.microsoft.com/en-us/dotnet/framework/install/on-windows-and-server
+Microsoft .NET Framework 4.8.1 Runtime:
+https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481
+
+Everyday controls
+-----------------
+Open Settings by double-clicking the circular grid icon near the clock.
+If the icon is tucked away, click the arrow for hidden icons. Opening
+Reactor Beats.exe a second time also brings up Settings.
+
+Choose Output device > Follow default output to use your usual speakers
+or headphones. If your player sends audio to a particular device, select
+that device. The six band indicators in Settings show what the app hears.
+Audio processing stays on your PC and the app does not record your audio.
+
+Each frequency meter in Settings is a separate on/off button. Highlighted
+bands drive motion. For example, click All bands, then click Upper and Treble
+to turn both off. Sub, Bass, Low mid and Mid now span the whole platform.
+Meters still show incoming audio so you can see what you have excluded.
+Turning every band off lets the plates settle. All bands restores the full
+spectrum. Your selection is saved when you quit.
+Frequency mapping controls the radial, horizontal or ripple pattern.
+
+Turn up Sensitivity to lift the plates further. At 4, peak travel reaches
+twice the Base travel setting. For example, a base of 3 allows a peak of
+6 block widths at the center in radial mode. Reduced motion lowers travel
+to one quarter. These controls leave playback volume alone.
+
+Right-click the tray icon for these controls:
+* Move the widget: turn off Click-through, drag the platform, then turn
+  Click-through back on so you can click the windows underneath.
+* Hide widget stops capture. Show widget brings it back. Pause leaves the
+  widget visible and lets the plates settle.
+* Quit Reactor Beats closes the widget and stops its audio helper. Closing
+  only the Settings window keeps the widget running.
+
+If something looks wrong
+------------------------
+No movement: Play an audible local song. In Settings select Live system
+audio as the Source, clear Pause capture and motion, and check Output device.
+After reconnecting headphones, click Reconnect. Some protected or exclusive
+playback may be unavailable. To check the picture independently, select the
+mixed synthetic preview, then switch back to Live system audio.
+
+Missing widget: Open the tray menu. Select Show widget if offered, then
+Reposition on monitor. Reset defaults restores the original placement.
+
+Missing DLL or audio helper: Extract the complete ZIP again into a fresh
+folder and launch the EXE there. The resources folder contains AudioCapture.exe.
+
+To remove the app: If you enabled Launch on login, turn it off in Settings.
+Choose Quit Reactor Beats from the tray and delete the extracted app folder.
