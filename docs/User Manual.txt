@@ -1,15 +1,15 @@
-REACTOR BEATS 1.3  |  WINDOWS USER MANUAL
+BEATS REACTOR 1.3  |  WINDOWS USER MANUAL
 
 First launch
 ------------
-1. Right-click the Reactor Beats ZIP in File Explorer and choose Extract All.
-2. Open the extracted Reactor Beats-win32-x64 folder. Double-click
-   Reactor Beats.exe. Keep the other files and folders alongside it.
+1. Right-click the Beats Reactor ZIP in File Explorer and choose Extract All.
+2. Open the extracted Beats Reactor-win32-x64 folder. Double-click
+   Beats Reactor.exe. Keep the other files and folders alongside it.
 3. Play a song or video through your speakers or headphones. Look above the
    taskbar at the lower left of your screen. The steel plates move with the
    sound and settle when playback stops.
 
-For a desktop shortcut, right-click Reactor Beats.exe, choose Show more
+For a desktop shortcut, right-click Beats Reactor.exe, choose Show more
 options if available, then Send to > Desktop (create shortcut).
 
 What your PC needs
@@ -38,7 +38,7 @@ Everyday controls
 -----------------
 Open Settings by double-clicking the circular grid icon near the clock.
 If the icon is tucked away, click the arrow for hidden icons. Opening
-Reactor Beats.exe a second time also brings up Settings.
+Beats Reactor.exe a second time also brings up Settings.
 
 Choose Output device > Follow default output to use your usual speakers
 or headphones. If your player sends audio to a particular device, select
@@ -63,7 +63,7 @@ Right-click the tray icon for these controls:
   Click-through back on so you can click the windows underneath.
 * Hide widget stops capture. Show widget brings it back. Pause leaves the
   widget visible and lets the plates settle.
-* Quit Reactor Beats closes the widget and stops its audio helper. Closing
+* Quit Beats Reactor closes the widget and stops its audio helper. Closing
   only the Settings window keeps the widget running.
 
 If something looks wrong
@@ -81,4 +81,4 @@ Missing DLL or audio helper: Extract the complete ZIP again into a fresh
 folder and launch the EXE there. The resources folder contains AudioCapture.exe.
 
 To remove the app: If you enabled Launch on login, turn it off in Settings.
-Choose Quit Reactor Beats from the tray and delete the extracted app folder.
+Choose Quit Beats Reactor from the tray and delete the extracted app folder.

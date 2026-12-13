@@ -22,6 +22,8 @@ import {
 } from '../shared/contracts.ts'
 import { bounds } from './placement.ts'
 import { Capture } from './audio.ts'
+const appName = 'Beats Reactor'
+app.setName(appName)
 app.commandLine.appendSwitch('disable-background-networking')
 if (!app.requestSingleInstanceLock()) {
   app.quit()
@@ -107,7 +109,7 @@ function openSettings() {
     height: 790,
     minWidth: 440,
     minHeight: 460,
-    title: 'Reactor Beats settings',
+    title: `${appName} settings`,
     backgroundColor: '#edece6',
     webPreferences: prefs(),
   })
@@ -236,7 +238,7 @@ function menu() {
         },
       },
       { type: 'separator' },
-      { label: 'Quit Reactor Beats', click: () => app.quit() },
+      { label: `Quit ${appName}`, click: () => app.quit() },
     ]),
   )
 }
@@ -294,7 +296,7 @@ function init() {
     path.join(app.getAppPath(), 'dist', 'tray.png'),
   )
   tray = new Tray(icon)
-  tray.setToolTip('Reactor Beats')
+  tray.setToolTip(appName)
   tray.on('double-click', openSettings)
   function displays() {
     state.displays = screen

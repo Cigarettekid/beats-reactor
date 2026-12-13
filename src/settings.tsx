@@ -100,7 +100,7 @@ function App() {
   return (
     <>
       <header>
-        <h1>Reactor Beats</h1>
+        <h1>Beats Reactor</h1>
         <span>Settings</span>
       </header>
       <section>

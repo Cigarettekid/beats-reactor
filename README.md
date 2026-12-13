@@ -1,4 +1,4 @@
-# Reactor Beats
+# Beats Reactor
 
 A Windows desktop audio visualizer built as a miniature steel platform. Its 437 independently moving plates follow the sound playing through a selected Windows output. The widget starts at the lower left, with a transparent background, click-through enabled and no visible controls.
 
@@ -8,7 +8,7 @@ A Windows desktop audio visualizer built as a miniature steel platform. Its 437 
 
 The [user manual](docs/User%20Manual.txt) covers prerequisites, first launch, tray controls and troubleshooting. A copy ships beside the executable.
 
-Extract `release/Reactor-Beats-1.3.0-win-x64.zip`, or copy the entire `release/1.3.0/Reactor Beats-win32-x64` directory to a writable location and double-click **Reactor Beats.exe**. Keep its resources and DLLs alongside it. The portable distribution uses the Windows .NET Framework 4.x runtime for its x64 helper. The tested machine has Framework 4.8.1. The binary is unsigned and Windows SmartScreen may prompt on first launch.
+Extract `release/Beats-Reactor-1.3.0-win-x64.zip`, or copy the entire `release/1.3.0/Beats Reactor-win32-x64` directory to a writable location and double-click **Beats Reactor.exe**. Keep its resources and DLLs alongside it. The portable distribution uses the Windows .NET Framework 4.x runtime for its x64 helper. The tested machine has Framework 4.8.1. The binary is unsigned and Windows SmartScreen may prompt on first launch.
 
 Play audio through your usual output. Right-click the circular grid icon in the notification area, including its overflow menu, to open **Settings**. Double-clicking the icon or launching the executable again also opens settings. Select **Follow default output** to follow the multimedia render endpoint or choose a specific device. The diagnostics show the endpoint name, sample rate, band activity and frame rates.
 
@@ -24,16 +24,16 @@ npm.cmd run build
 npm.cmd start
 ```
 
-The first dependency installation and Electron binary download require Internet access. The built application runs locally. There is no development web server. After changing source, rebuild and relaunch. Configuration is stored in Electron's per-user application data directory, normally `%APPDATA%\reactor-beats\settings.json`.
+The first dependency installation and Electron binary download require Internet access. The built application runs locally. There is no development web server. After changing source, rebuild and relaunch. Configuration is stored in Electron's per-user application data directory, normally `%APPDATA%\Beats Reactor\settings.json`.
 
 ```powershell
 npm.cmd test
 npm.cmd run package
-node scripts/loopback-test.mjs "release/1.3.0/Reactor Beats-win32-x64/resources/AudioCapture.exe"
+node scripts/loopback-test.mjs "release/1.3.0/Beats Reactor-win32-x64/resources/AudioCapture.exe"
 node scripts/smoke.mjs
 ```
 
-The loopback test plays a short 1 kHz WAV through the default device. The packaged smoke test opens a temporary profile, captures screenshots, plays four short tones, switches the application's capture endpoint and terminates its own helper once to exercise recovery. Run these in an interactive Windows session with the default output audible and other playback stopped. To recreate the ZIP, run `tar.exe -a -c -f release/Reactor-Beats-1.3.0-win-x64.zip -C release/1.3.0 'Reactor Beats-win32-x64'` after packaging. Packaging regenerates `release/1.3.0/Reactor Beats-win32-x64`. Keep personal files outside that generated directory.
+The loopback test plays a short 1 kHz WAV through the default device. The packaged smoke test opens a temporary profile, captures screenshots, plays four short tones, switches the application's capture endpoint and terminates its own helper once to exercise recovery. Run these in an interactive Windows session with the default output audible and other playback stopped. To recreate the ZIP, run `tar.exe -a -c -f release/Beats-Reactor-1.3.0-win-x64.zip -C release/1.3.0 'Beats Reactor-win32-x64'` after packaging. Packaging regenerates `release/1.3.0/Beats Reactor-win32-x64`. Keep personal files outside that generated directory.
 
 ## Troubleshooting
 

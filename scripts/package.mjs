@@ -25,7 +25,7 @@ for (const p of ['three', 'react', 'react-dom', 'scheduler'])
 const [folder] = await packager({
   dir: stage,
   out: path.join('release', pkg.version),
-  name: 'Reactor Beats',
+  name: 'Beats Reactor',
   platform: 'win32',
   arch: 'x64',
   electronVersion: pkg.devDependencies.electron,

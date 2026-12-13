@@ -1,4 +1,4 @@
-# Reactor Beats implementation record
+# Beats Reactor implementation record
 
 | Phase | Implementation and verification |
 |---|---|

@@ -1,5 +1,5 @@
 {
-  "name": "reactor-beats",
+  "name": "beats-reactor",
   "version": "1.3.0",
   "private": true,
   "description": "Local Windows system-audio sculpture",

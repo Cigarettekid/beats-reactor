@@ -1,4 +1,4 @@
-# Reactor Beats — Windows Desktop Audio Visualizer
+# Beats Reactor — Windows Desktop Audio Visualizer
 
 ## 1. Product objective
 Build a standalone Windows 10/11 desktop application from an empty repository. Render a realistic miniature industrial reactor-inspired circular platform whose individual square metal blocks move vertically in response to live music. The visualizer sits in the lower-left corner of the selected monitor, with a transparent background and optional always-on-top/click-through behavior. It must work with QQ Music, Spotify, NetEase Cloud Music and other applications through local system audio capture, without music-service credentials, paid APIs, cloud servers or a microphone. This is fictional visual art, not a nuclear engineering simulator; no real reactor operation or technical reactor parameters are needed.

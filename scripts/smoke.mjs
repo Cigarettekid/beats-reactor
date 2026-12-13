@@ -8,7 +8,7 @@ import assert from 'node:assert/strict'
 delete process.env.ELECTRON_RUN_AS_NODE
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
-const exe = path.resolve('release', version, 'Reactor Beats-win32-x64/Reactor Beats.exe')
+const exe = path.resolve('release', version, 'Beats Reactor-win32-x64/Beats Reactor.exe')
 fs.mkdirSync('test-output', { recursive: true })
 fs.mkdirSync('docs/screenshots', { recursive: true })
 const profile = fs.mkdtempSync(path.resolve('test-output/profile-'))
@@ -93,7 +93,7 @@ async function launch() {
     logs: () => logs,
     quit: async () => {
       await evaluate(
-        'setTimeout(()=>globalThis.lastMenu?lastMenu.items.find(i=>i.label===\"Quit Reactor Beats\").click():E.app.quit(),50);true',
+        'setTimeout(()=>globalThis.lastMenu?lastMenu.items.find(i=>i.label===\"Quit Beats Reactor\").click():E.app.quit(),50);true',
       )
       sock.close()
       await closed
@@ -105,6 +105,10 @@ try {
   session = await launch()
   let { renderer, evaluate } = session
   await sleep(1400)
+  assert.equal(await evaluate('E.app.getName()'), 'Beats Reactor')
+  assert.equal(await renderer('widget', 'document.title'), 'Beats Reactor')
+  assert.equal(await renderer('panel', 'document.title'), 'Beats Reactor settings')
+  assert.equal(await renderer('panel', 'document.querySelector("h1").textContent'), 'Beats Reactor')
   const live = await renderer('panel', 'window.reactor.read()')
   console.log(
     'Packaged live state',
